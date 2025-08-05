@@ -1,0 +1,393 @@
+<html lang="zh-CN"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>青海微佳互联网服务有限公司</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1a365d', 
+            secondary: '#4299e1', 
+          },
+          fontFamily: {
+            sans: ['-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .content-auto {
+        content-visibility: auto;
+      }
+
+      .text-shadow {
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+  <!-- 导航栏 -->
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <div class="flex items-center">
+        <!-- 公司Logo -->
+        <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/49c9cef3c8fe475db52a49ec47262afc~tplv-a9rns2rl98-image.image?rcl=20250805141356D0A53F45DB660713972B&amp;rk3s=8e244e95&amp;rrcfp=e75484ac&amp;x-expires=1754979237&amp;x-signature=AdBMIuifolU7EQFNJO97KLdksQo%3D" alt="微佳服务Logo" class="h-10 w-auto">
+        <div class="text-primary font-bold text-2xl ml-2">微佳服务</div>
+      </div>
+      <!-- 导航菜单 -->
+      <nav class="hidden md:flex space-x-8">
+        <a href="#about" class="text-gray-600 hover:text-primary transition">关于我们</a>
+        <a href="#services" class="text-gray-600 hover:text-primary transition">业务范围</a>
+        <a href="#products" class="text-gray-600 hover:text-primary transition">产品成果</a>
+        <a href="#contact" class="text-gray-600 hover:text-primary transition">联系我们</a>
+      </nav>
+      <!-- 移动端菜单按钮 -->
+      <button class="md:hidden text-gray-600" id="menuBtn">
+        <i class="fa fa-bars text-xl"></i>
+      </button>
+    </div>
+    <!-- 移动端菜单 -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white shadow-md px-4 py-2">
+      <a href="#about" class="block py-2 text-gray-600 hover:text-primary">关于我们</a>
+      <a href="#services" class="block py-2 text-gray-600 hover:text-primary">业务范围</a>
+      <a href="#products" class="block py-2 text-gray-600 hover:text-primary">产品成果</a>
+      <a href="#contact" class="block py-2 text-gray-600 hover:text-primary">联系我们</a>
+    </div>
+  </header>
+
+  <!-- 英雄区域 -->
+  <section class="bg-primary text-white py-16 md:py-24">
+    <div class="container mx-auto px-4">
+      <div class="max-w-3xl mx-auto text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-6 text-shadow">科技赋能农牧业，数据驱动乡村振兴</h1>
+        <p class="text-xl md:text-2xl opacity-90 mb-8">连接融合省内外资源，打造西部领先“农牧业+金融+数据”生态服务平台</p>
+        <a href="#contact" class="inline-block bg-white text-primary font-medium px-8 py-3 rounded-md hover:bg-gray-100 transition duration-300">联系我们</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于我们 -->
+  <section id="about" class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="max-w-3xl mx-auto text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4 text-gray-800">关于我们</h2>
+        <div class="w-20 h-1 bg-primary mx-auto"></div>
+      </div>
+
+      <div class="flex flex-col md:flex-row items-center gap-12">
+        <div class="md:w-1/2">
+          <img src="https://picsum.photos/600/400?random=1" alt="公司办公环境" class="rounded-lg shadow-lg w-full h-auto">
+        </div>
+        <div class="md:w-1/2">
+          <h3 class="text-2xl font-semibold mb-4 text-gray-800">青海微佳互联网服务有限公司</h3>
+          <p class="text-gray-600 mb-4">
+            成立于2016年10月24日，立足青藏高原，以“科技赋能农牧业，数据驱动乡村振兴”为核心理念，专注农牧产业数字化与普惠金融服务。连接融合省内外平台资源、信息化服务、技术开发等要素，致力于打造中国西部领先的“农牧业+金融+数据”全链条生态服务平台。
+          </p>
+          <p class="text-gray-600 mb-4">
+            团队运营过青海过日子网、微佳便利店、京东仓配一体和碰一下支付等平台，2022年当选青海省电子商务协会会长单位，参与建设青海国家电商产业物流园项目，推动农畜产品体系升级。秉持“求是、协力、执行、创新”价值理念，2025年3月成为支付宝碰一下省级服务商，聚焦五代互联网金融服务创新。
+          </p>
+          <div class="flex flex-wrap gap-4 mt-6">
+            <div class="flex items-center">
+              <i class="fa fa-check-circle text-primary mr-2"></i>
+              <span>84个注册商标</span>
+            </div>
+            <div class="flex items-center">
+              <i class="fa fa-check-circle text-primary mr-2"></i>
+              <span>1项专利</span>
+            </div>
+            <div class="flex items-center">
+              <i class="fa fa-check-circle text-primary mr-2"></i>
+              <span>5项软件著作权</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 业务范围 -->
+  <section id="services" class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="max-w-3xl mx-auto text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4 text-gray-800">业务范围</h2>
+        <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+        <p class="text-gray-600">连接融合省内外资源，提供多维度综合服务</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- 业务1 -->
+        <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition">
+          <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+            <i class="fa fa-cogs text-2xl text-primary"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-3">信息化服务与技术开发</h3>
+          <p class="text-gray-600">
+            融合省内外平台资源，开展信息化服务及技术开发，助力产业数字化升级。
+          </p>
+        </div>
+
+        <!-- 业务2 -->
+        <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition">
+          <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+            <i class="fa fa-line-chart text-2xl text-primary"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-3">农牧产业数字化服务</h3>
+          <p class="text-gray-600">
+            以“科技赋能农牧业”为理念，推动农牧产业生产、供应链等体系提档升级。
+          </p>
+        </div>
+
+        <!-- 业务3 -->
+        <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition">
+          <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+            <i class="fa fa-money text-2xl text-primary"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-3">普惠金融与支付服务</h3>
+          <p class="text-gray-600">
+            聚焦金融服务创新，如支付宝“碰一下”支付，为小微商户等提供解决方案。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品成果 -->
+  <section id="products" class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="max-w-3xl mx-auto text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4 text-gray-800">产品与成果</h2>
+        <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+        <p class="text-gray-600">运营平台与重要成就展示</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- 产品1 -->
+        <div class="flex flex-col md:flex-row gap-6">
+          <div class="md:w-1/3">
+            <img src="https://picsum.photos/300/300?random=2" alt="青海过日子网" class="rounded-lg shadow w-full h-auto">
+          </div>
+          <div class="md:w-2/3">
+            <h3 class="text-xl font-semibold mb-2">青海过日子网</h3>
+            <p class="text-gray-600 mb-3">
+              本地综合服务平台，为青海用户提供生活服务、信息资讯等内容，助力区域生活数字化。
+            </p>
+            <a href="#" class="text-primary hover:underline inline-flex items-center">
+              了解更多 <i class="fa fa-arrow-right ml-1"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 产品2 -->
+        <div class="flex flex-col md:flex-row gap-6">
+          <div class="md:w-1/3">
+            <img src="https://picsum.photos/300/300?random=3" alt="微佳便利店" class="rounded-lg shadow w-full h-auto">
+          </div>
+          <div class="md:w-2/3">
+            <h3 class="text-xl font-semibold mb-2">微佳便利店</h3>
+            <p class="text-gray-600 mb-3">
+              线上线下融合的便利店服务平台，优化零售供应链，便捷居民购物，推动本地零售数字化。
+            </p>
+            <a href="#" class="text-primary hover:underline inline-flex items-center">
+              了解更多 <i class="fa fa-arrow-right ml-1"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 产品3 -->
+        <div class="flex flex-col md:flex-row gap-6">
+          <div class="md:w-1/3">
+            <img src="https://picsum.photos/300/300?random=4" alt="京东仓配一体" class="rounded-lg shadow w-full h-auto">
+          </div>
+          <div class="md:w-2/3">
+            <h3 class="text-xl font-semibold mb-2">京东仓配一体</h3>
+            <p class="text-gray-600 mb-3">
+              携手京东打造仓配体系，优化物流供应链，提升青海地区电商物流效率与服务质量。
+            </p>
+            <a href="#" class="text-primary hover:underline inline-flex items-center">
+              了解更多 <i class="fa fa-arrow-right ml-1"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 产品4 -->
+        <div class="flex flex-col md:flex-row gap-6">
+          <div class="md:w-1/3">
+            <img src="https://picsum.photos/300/300?random=5" alt="碰一下支付" class="rounded-lg shadow w-full h-auto">
+          </div>
+          <div class="md:w-2/3">
+            <h3 class="text-xl font-semibold mb-2">碰一下支付</h3>
+            <p class="text-gray-600 mb-3">
+              聚焦第五代互联网金融服务，以支付宝“碰一下”为核心，为小微商户提供便捷支付方案。
+            </p>
+            <a href="#" class="text-primary hover:underline inline-flex items-center">
+              了解更多 <i class="fa fa-arrow-right ml-1"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系我们 -->
+  <section id="contact" class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="max-w-3xl mx-auto text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4 text-gray-800">联系我们</h2>
+        <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+        <p class="text-gray-600">如有合作需求或咨询，欢迎联系我们</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+        <div>
+          <form class="bg-white p-6 rounded-lg shadow-md">
+            <div class="mb-4">
+              <label for="name" class="block text-gray-700 mb-2">姓名</label>
+              <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="请输入您的姓名">
+            </div>
+            <div class="mb-4">
+              <label for="email" class="block text-gray-700 mb-2">邮箱</label>
+              <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="请输入您的邮箱">
+            </div>
+            <div class="mb-6">
+              <label for="message" class="block text-gray-700 mb-2">留言</label>
+              <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="请输入您的留言内容"></textarea>
+            </div>
+            <button type="submit" class="w-full bg-primary text-white font-medium py-3 px-4 rounded-md hover:bg-primary/90 transition">发送留言</button>
+          </form>
+        </div>
+
+        <div class="flex flex-col justify-center">
+          <div class="mb-8">
+            <h3 class="text-2xl font-semibold mb-4">联系方式</h3>
+            <div class="space-y-4">
+              <div class="flex items-start">
+                <div class="mt-1 mr-4 text-primary">
+                  <i class="fa fa-map-marker text-xl"></i>
+                </div>
+                <div>
+                  <h4 class="font-medium">公司地址</h4>
+                  <p class="text-gray-600">青海省西宁市小桥大街恒利大厦12楼</p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <div class="mt-1 mr-4 text-primary">
+                  <i class="fa fa-phone text-xl"></i>
+                </div>
+                <div>
+                  <h4 class="font-medium">联系电话</h4>
+                  <p class="text-gray-600">15202560887</p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <div class="mt-1 mr-4 text-primary">
+                  <i class="fa fa-envelope text-xl"></i>
+                </div>
+                <div>
+                  <h4 class="font-medium">电子邮箱</h4>
+                  <p class="text-gray-600">暂未提供</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div>
+            <h3 class="text-2xl font-semibold mb-4">关注我们</h3>
+            <div class="flex space-x-4">
+              <a href="#" class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition">
+                <i class="fa fa-weixin"></i>
+              </a>
+              <a href="#" class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition">
+                <i class="fa fa-weibo"></i>
+              </a>
+              <a href="#" class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition">
+                <i class="fa fa-linkedin"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="bg-gray-800 text-white py-12">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+        <div>
+          <h3 class="text-xl font-bold mb-4">青海微佳互联网服务有限公司</h3>
+          <p class="text-gray-400">科技赋能农牧业，数据驱动乡村振兴</p>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">快速链接</h4>
+          <ul class="space-y-2">
+            <li><a href="#about" class="text-gray-400 hover:text-white transition">关于我们</a></li>
+            <li><a href="#services" class="text-gray-400 hover:text-white transition">业务范围</a></li>
+            <li><a href="#products" class="text-gray-400 hover:text-white transition">产品成果</a></li>
+            <li><a href="#contact" class="text-gray-400 hover:text-white transition">联系我们</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">业务领域</h4>
+          <ul class="space-y-2">
+            <li><a href="#" class="text-gray-400 hover:text-white transition">信息化服务</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition">农牧产业数字化</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition">普惠金融服务</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition">支付解决方案</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">联系信息</h4>
+          <ul class="space-y-2">
+            <li class="flex items-center text-gray-400">
+              <i class="fa fa-map-marker mr-2"></i>
+              <span>青海省西宁市小桥大街恒利大厦12楼</span>
+            </li>
+            <li class="flex items-center text-gray-400">
+              <i class="fa fa-phone mr-2"></i>
+              <span>15202560887</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+        <p>© 2025 青海微佳互联网服务有限公司 版权所有</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 移动端菜单切换
+    document.getElementById('menuBtn').addEventListener('click', function() {
+      const mobileMenu = document.getElementById('mobileMenu');
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // 平滑滚动
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href');
+        const targetElement = document.querySelector(targetId);
+        
+        if (targetElement) {
+          window.scrollTo({
+            top: targetElement.offsetTop - 80,
+            behavior: 'smooth'
+          });
+          
+          // 关闭移动菜单
+          document.getElementById('mobileMenu').classList.add('hidden');
+        }
+      });
+    });
+  </script>
+
+
+    </body></html>
